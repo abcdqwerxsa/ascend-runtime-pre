@@ -1,0 +1,12 @@
+version=v7.1.RC1
+arch=aarch64
+os=linux
+path=/usr/local/Ascend/Ascend-Docker-Runtime
+build=Ascend-docker-runtime_7.1.RC1-aarch64
+a500=n
+a500a2=n
+a200=n
+a200isoc=n
+a200ia2=n
+install-scene=docker
+config-file-path=
